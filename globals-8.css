@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --lavanda-acinzentado: #B9B5D6;
+  --azul-acinzentado-elegante: #AFC6D7;
+  --grafite-translucido: #2E2E38;
+  --branco-perola: #F6F5FA;
+}
+
+body {
+  background-color: var(--branco-perola);
+  color: var(--grafite-translucido);
+}
